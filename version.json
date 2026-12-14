@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.1.2",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.1.2/app-sideload-release.apk",
-  "releaseNotes": "Mood-aware sequencing (Happy -> Neutral -> Sad for happy songs, Sad -> Neutral -> Happy for sad songs)."
+  "versionCode": 9,
+  "versionName": "1.1.5",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.1.5/app-sideload-release.apk",
+  "releaseNotes": "Fixed background playback stopping after 30-40s + notification panel & lock-screen controls."
 }
