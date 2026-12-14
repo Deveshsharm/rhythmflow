@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.1.5",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.1.5/app-sideload-release.apk",
-  "releaseNotes": "Fixed background playback stopping after 30-40s + notification panel & lock-screen controls."
+  "versionCode": 10,
+  "versionName": "1.1.6",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.1.6/app-sideload-release.apk",
+  "releaseNotes": "Prioritized Fast/Mid/Slow pace order + fixed update cache-busting."
 }
