@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.1.1",
-  "apkUrl": "",
-  "releaseNotes": "Full-library rhythm sequence, duplicate skip, and online/offline mode."
+  "versionCode": 6,
+  "versionName": "1.1.2",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.1.2/app-sideload-release.apk",
+  "releaseNotes": "Mood-aware sequencing (Happy -> Neutral -> Sad for happy songs, Sad -> Neutral -> Happy for sad songs)."
 }
