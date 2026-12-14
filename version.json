@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.1.6",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.1.6/app-sideload-release.apk",
-  "releaseNotes": "Prioritized Fast/Mid/Slow pace order + fixed update cache-busting."
+  "versionCode": 11,
+  "versionName": "1.1.7",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.1.7/app-sideload-release.apk",
+  "releaseNotes": "Added Equalizer & Bass Boost, Playlists, Favorites, Album Art, Folder/Voice-Note Filters, Previous Track History, Re-analyze, and Online Retry."
 }
