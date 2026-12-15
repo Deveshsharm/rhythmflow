@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "1.2.1",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.1/app-sideload-release.apk",
-  "releaseNotes": "Added DJ Auto-Remix section (hours-long non-stop dance mix chained from previous songs) + instant GitHub API update checks."
+    "versionCode": 16,
+    "versionName": "1.2.2",
+    "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.2/app-sideload-release.apk",
+    "releaseNotes": "Dynamic DJ Auto Mashup: splits downloaded songs into natural 2-4 line musical phrases around vocal/beat energy valleys, weaves phrases back-and-forth across rhythm-matched songs with smooth beat-sync and phrase-edge fades so all songs play completely in seamless remix flow."
 }
