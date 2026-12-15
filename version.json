@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "1.2.12",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.12/app-sideload-release.apk",
-  "releaseNotes": "v1.2.12 Seamless Gapless Transitions & Play/Pause Fix:\n- Fixed Pause -> Play stopping again (instant playWhenReady state sync + unconditional Android 12+ foreground service handling)\n- Eliminated long gaps between songs via ExoPlayer skipSilenceEnabled, faster seek-ready crossfade handoff, and tighter vocal-break cueing\n- Added smooth crossfading to offline Smart Shuffle and Full-song Remix mode too"
+  "versionCode": 27,
+  "versionName": "1.2.13",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.13/app-sideload-release.apk",
+  "releaseNotes": "v1.2.13 True Multi-Song DJ Variation:\n- Fixed unscanned tracks receiving full-song 0..4:00 placeholders instead of beat-aligned hook slices\n- Fixed DJ Mashup A <-> B ping-pong repetition & queue-rebuild resets so fresh songs weave across your library continuously\n- Refreshed cached vocal-break scanner (rev 9) + prioritized DJ-eligible tracks during background phrase scanning"
 }
