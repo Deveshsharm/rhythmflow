@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.1.8",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.1.8/app-sideload-release.apk",
-  "releaseNotes": "Equal musical feel shuffle (medium-beat fast groove fix) + automatic first-open update modal with What's New details."
+  "versionCode": 13,
+  "versionName": "1.1.9",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.1.9/app-sideload-release.apk",
+  "releaseNotes": "Fixed app startup crash on launch + equal musical feel shuffle & first-open update modal."
 }
