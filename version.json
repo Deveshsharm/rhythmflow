@@ -1,6 +1,6 @@
 {
-    "versionCode": 17,
-    "versionName": "1.2.3",
-    "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.3/app-sideload-release.apk",
-    "releaseNotes": "v1.2.3: Vocal-pause para detection so mashup finishes every word & stanza cleanly before switching songs + Offline ID3 lyrics, theme & boli matching (Bhakti, Romantic, Breakup, Party/Naati) alongside rhythm & bass."
+    "versionCode": 18,
+    "versionName": "1.2.4",
+    "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.4/app-sideload-release.apk",
+    "releaseNotes": "v1.2.4: Dual-deck 2.6s equal-power DJ crossfader, padded 750ms+ vocal-break detection (zero half-words), chronological para progression, natural vocals (+/-1.5% speed), and ID3 lyric theme matching."
 }
