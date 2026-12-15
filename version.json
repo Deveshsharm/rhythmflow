@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "1.2.11",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.11/app-sideload-release.apk",
-  "releaseNotes": "v1.2.11 Play/Pause Fix & DJ Flow:\n- Fixed Play/Pause button responsiveness (handles disconnected service, STATE_ENDED, STATE_IDLE, buffering sync & zero-volume crossfade recovery)\n- Larger dedicated circular Play/Pause buttons on Mini Player and Now Playing sheet\n- Locked upbeat DJ Auto-Mashup to energetic songs, skipping quiet 0:00 intros, instrumental-only dips, and slow ballads"
+  "versionCode": 26,
+  "versionName": "1.2.12",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.12/app-sideload-release.apk",
+  "releaseNotes": "v1.2.12 Seamless Gapless Transitions & Play/Pause Fix:\n- Fixed Pause -> Play stopping again (instant playWhenReady state sync + unconditional Android 12+ foreground service handling)\n- Eliminated long gaps between songs via ExoPlayer skipSilenceEnabled, faster seek-ready crossfade handoff, and tighter vocal-break cueing\n- Added smooth crossfading to offline Smart Shuffle and Full-song Remix mode too"
 }
