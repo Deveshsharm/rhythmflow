@@ -1,6 +1,6 @@
 {
-    "versionCode": 21,
-    "versionName": "1.2.7",
-    "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.7/app-sideload-release.apk",
-    "releaseNotes": "v1.2.7: Hook-First DJ Banger entry (incoming songs drop directly on their peak chorus/bass hook), Master-Tempo beat sync (+/-4%, pitch=1.0f), live Next Mix cue, 24s-54s complete stanza cuts, and gapless 1.4s dual-deck crossfade."
+    "versionCode": 22,
+    "versionName": "1.2.8",
+    "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.8/app-sideload-release.apk",
+    "releaseNotes": "v1.2.8: Fixed unseekable MP3 ClippingException on Hook-First entry (CBR seeking enabled + 0:00 fallback), preserved staged mashup queue & crossfade monitor during background scans, Master-Tempo beat sync, and gapless dual-deck crossfade."
 }
