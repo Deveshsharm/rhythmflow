@@ -1,6 +1,6 @@
 {
-    "versionCode": 16,
-    "versionName": "1.2.2",
-    "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.2/app-sideload-release.apk",
-    "releaseNotes": "Dynamic DJ Auto Mashup: splits downloaded songs into natural 2-4 line musical phrases around vocal/beat energy valleys, weaves phrases back-and-forth across rhythm-matched songs with smooth beat-sync and phrase-edge fades so all songs play completely in seamless remix flow."
+    "versionCode": 17,
+    "versionName": "1.2.3",
+    "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.3/app-sideload-release.apk",
+    "releaseNotes": "v1.2.3: Vocal-pause para detection so mashup finishes every word & stanza cleanly before switching songs + Offline ID3 lyrics, theme & boli matching (Bhakti, Romantic, Breakup, Party/Naati) alongside rhythm & bass."
 }
