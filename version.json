@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "1.2.10",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.10/app-sideload-release.apk",
-  "releaseNotes": "v1.2.10 DJ Flow & Energy Lock:\n- Locked upbeat DJ Auto-Mashup to energetic songs (filters out slow ballads & double-BPM slow tracks)\n- Trimmed quiet 0:00 intros and instrumental-only tune dips when energetic vocal hooks exist\n- Continuous energy & vocal-groove phrase chaining on revisits instead of dropping back to slow intros"
+  "versionCode": 25,
+  "versionName": "1.2.11",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.11/app-sideload-release.apk",
+  "releaseNotes": "v1.2.11 Play/Pause Fix & DJ Flow:\n- Fixed Play/Pause button responsiveness (handles disconnected service, STATE_ENDED, STATE_IDLE, buffering sync & zero-volume crossfade recovery)\n- Larger dedicated circular Play/Pause buttons on Mini Player and Now Playing sheet\n- Locked upbeat DJ Auto-Mashup to energetic songs, skipping quiet 0:00 intros, instrumental-only dips, and slow ballads"
 }
