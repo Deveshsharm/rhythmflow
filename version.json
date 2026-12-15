@@ -1,6 +1,6 @@
 {
-    "versionCode": 20,
-    "versionName": "1.2.6",
-    "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.6/app-sideload-release.apk",
-    "releaseNotes": "v1.2.6: Gapless 1.4s dual-deck crossfade (fixed buffer-cancel gap + 320ms AudioTrack pre-roll), 30s-66s complete stanza cuts, beat-pickup entry (no silent intro gap), and ID3 lyric theme matching."
+    "versionCode": 21,
+    "versionName": "1.2.7",
+    "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.7/app-sideload-release.apk",
+    "releaseNotes": "v1.2.7: Hook-First DJ Banger entry (incoming songs drop directly on their peak chorus/bass hook), Master-Tempo beat sync (+/-4%, pitch=1.0f), live Next Mix cue, 24s-54s complete stanza cuts, and gapless 1.4s dual-deck crossfade."
 }
