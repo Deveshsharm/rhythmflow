@@ -1,6 +1,6 @@
 {
-    "versionCode": 19,
-    "versionName": "1.2.5",
-    "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.5/app-sideload-release.apk",
-    "releaseNotes": "v1.2.5: Stereo center-vs-side vocal interlude detection (>=2.0s breaks, zero mid-sentence cuts), 1.6s dual-deck equal-power DJ crossfade inside instrumental breaks, auto-reset old phrase cache, and ID3 lyric theme matching."
+    "versionCode": 20,
+    "versionName": "1.2.6",
+    "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.6/app-sideload-release.apk",
+    "releaseNotes": "v1.2.6: Gapless 1.4s dual-deck crossfade (fixed buffer-cancel gap + 320ms AudioTrack pre-roll), 30s-66s complete stanza cuts, beat-pickup entry (no silent intro gap), and ID3 lyric theme matching."
 }
