@@ -1,6 +1,6 @@
 {
-    "versionCode": 22,
-    "versionName": "1.2.8",
-    "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.8/app-sideload-release.apk",
-    "releaseNotes": "v1.2.8: Fixed unseekable MP3 ClippingException on Hook-First entry (CBR seeking enabled + 0:00 fallback), preserved staged mashup queue & crossfade monitor during background scans, Master-Tempo beat sync, and gapless dual-deck crossfade."
+  "versionCode": 23,
+  "versionName": "1.2.9",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.9/app-sideload-release.apk",
+  "releaseNotes": "v1.2.9 DJ Auto-Mashup Experience:\n- Fixed Now Playing crash when Auto Mashup plays repeat song slices\n- Direct DJ toggle pill on Mini Player + DJ Auto-Mashup controls & clip sizes inside Now Playing\n- 'DJ Auto-Remix From Here' option on every track menu\n- Instant seamless mid-song DJ activation without restarting the track\n- Smoother 1.7s post-vocal crossfade so sentences finish cleanly without abrupt cuts"
 }
