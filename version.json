@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.1.9",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.1.9/app-sideload-release.apk",
-  "releaseNotes": "Fixed app startup crash on launch + equal musical feel shuffle & first-open update modal."
+  "versionCode": 14,
+  "versionName": "1.2.0",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.0/app-sideload-release.apk",
+  "releaseNotes": "Smart Online matching by offline song language/boli, bhakti & mood + equal musical feel shuffle & first-open update modal."
 }
