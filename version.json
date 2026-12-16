@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "1.2.15",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.15/app-sideload-release.apk",
-  "releaseNotes": "v1.2.15 Pure Single-Song Play, Tighter Rhythm Match & Longer Mix Slices:\n- Restored pure untouched single full-song playback (no early outro overlap or skipSilence chopping outside DJ Remix mode)\n- Tighter BPM, bass, and percussion matching (prevents false BPM doubling) & focuses Auto Mashup on strong matches\n- Longer 40s–1:30 (~62s) DJ Auto-Mashup slices with seamless 2.4s beat-overlap crossfade"
+  "versionCode": 30,
+  "versionName": "1.2.16",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.16/app-sideload-release.apk",
+  "releaseNotes": "v1.2.16 Feel-Lock Rhythm Protection & Weak-Point Stanza Mixing:\n- Strict pace & feel lock in BOTH single Smart Shuffle and DJ Remix so slow or heavy-bass romantic/lo-fi singer songs never play mid-set after fast high-bass tracks\n- Pure untouched full-song playback outside DJ mode + silent in-place audio re-analysis (kick/bass beat weighting at 30% drop)\n- Complete para completion (48s–92s) with 1.5s+ sustained weak-point interlude breaks so singing never cuts mid-line"
 }
