@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "1.2.13",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.13/app-sideload-release.apk",
-  "releaseNotes": "v1.2.13 True Multi-Song DJ Variation:\n- Fixed unscanned tracks receiving full-song 0..4:00 placeholders instead of beat-aligned hook slices\n- Fixed DJ Mashup A <-> B ping-pong repetition & queue-rebuild resets so fresh songs weave across your library continuously\n- Refreshed cached vocal-break scanner (rev 9) + prioritized DJ-eligible tracks during background phrase scanning"
+  "versionCode": 28,
+  "versionName": "1.2.14",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.14/app-sideload-release.apk",
+  "releaseNotes": "v1.2.14 Invisible Single-Track DJ Blend:\n- Beat-overlap 2.4s–3.2s equal-power crossfade cues incoming rhythm under the outgoing groove before vocals enter\n- Instant beat-match playback speed lock & automatic perceived loudness matching at handoff so transitions never jolt\n- Tighter BPM & spectral timbre sequencing + outro tail trimming across Auto Mashup and Smart Shuffle"
 }
