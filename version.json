@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "1.2.17",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.17/app-sideload-release.apk",
-  "releaseNotes": "v1.2.17 Accurate Mood Classification + Rhythm Feel-Lock:\n- Fixed word-boundary mood matching ('Sadhuu', 'Prasad' no longer match 'sad')\n- Prevented energetic, Himachali folk, and Shiv Bhakti tracks (e.g. Bam Lahiri, Sadhuu Jogia, Dhudua) from being misclassified as Sad\n- Strict pace & feel lock in BOTH single Smart Shuffle and DJ Remix + complete 48s–92s weak-point para transitions"
+  "versionCode": 33,
+  "versionName": "1.2.19",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.19/app-sideload-release.apk",
+  "releaseNotes": "v1.2.19 Resume Last Played (Offline & Online) + Instant Mood Refresh:\n- Remembers your last played song (offline MP3 or online stream), playback position, and DJ/Shuffle settings even after clearing the app from background/Recents\n- Instant startup mood reclassification fixes Pahadi folk & Shiv Bhakti songs (Bhala Sadhuu Jogia, Bam Lahiri, Dhudua) out of Sad immediately on launch\n- Preserves strict fast/high-bass rhythm feel-lock across Single Smart Shuffle & DJ Remix"
 }
