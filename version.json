@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "1.2.14",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.14/app-sideload-release.apk",
-  "releaseNotes": "v1.2.14 Invisible Single-Track DJ Blend:\n- Beat-overlap 2.4s–3.2s equal-power crossfade cues incoming rhythm under the outgoing groove before vocals enter\n- Instant beat-match playback speed lock & automatic perceived loudness matching at handoff so transitions never jolt\n- Tighter BPM & spectral timbre sequencing + outro tail trimming across Auto Mashup and Smart Shuffle"
+  "versionCode": 29,
+  "versionName": "1.2.15",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.15/app-sideload-release.apk",
+  "releaseNotes": "v1.2.15 Pure Single-Song Play, Tighter Rhythm Match & Longer Mix Slices:\n- Restored pure untouched single full-song playback (no early outro overlap or skipSilence chopping outside DJ Remix mode)\n- Tighter BPM, bass, and percussion matching (prevents false BPM doubling) & focuses Auto Mashup on strong matches\n- Longer 40s–1:30 (~62s) DJ Auto-Mashup slices with seamless 2.4s beat-overlap crossfade"
 }
