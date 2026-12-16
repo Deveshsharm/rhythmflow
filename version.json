@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "1.2.16",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.16/app-sideload-release.apk",
-  "releaseNotes": "v1.2.16 Feel-Lock Rhythm Protection & Weak-Point Stanza Mixing:\n- Strict pace & feel lock in BOTH single Smart Shuffle and DJ Remix so slow or heavy-bass romantic/lo-fi singer songs never play mid-set after fast high-bass tracks\n- Pure untouched full-song playback outside DJ mode + silent in-place audio re-analysis (kick/bass beat weighting at 30% drop)\n- Complete para completion (48s–92s) with 1.5s+ sustained weak-point interlude breaks so singing never cuts mid-line"
+  "versionCode": 31,
+  "versionName": "1.2.17",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.17/app-sideload-release.apk",
+  "releaseNotes": "v1.2.17 Accurate Mood Classification + Rhythm Feel-Lock:\n- Fixed word-boundary mood matching ('Sadhuu', 'Prasad' no longer match 'sad')\n- Prevented energetic, Himachali folk, and Shiv Bhakti tracks (e.g. Bam Lahiri, Sadhuu Jogia, Dhudua) from being misclassified as Sad\n- Strict pace & feel lock in BOTH single Smart Shuffle and DJ Remix + complete 48s–92s weak-point para transitions"
 }
