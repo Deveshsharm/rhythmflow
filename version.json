@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "1.2.23",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.23/app-sideload-release.apk",
-  "sha256": "47435559a994da82e114548c0ecf16ed9a010a894c0b5d2132ff39db8a764881",
-  "releaseNotes": "v1.2.23 Online Bhakti Rhythm Matching Fix:\n- Separates online Bhakti tracks into Fast Energetic Bhakti (Damru/Tandav/Bam Lahiri/Bholenath), Mid-Tempo Bhajan/Bhent, and Slow Calm Aarti/Mantra rhythms instead of forcing all Bhakti into one slow/medium tempo\n- Ranks online Bhakti tracks by matching pace + beat rhythm ahead of raw title tags so fast offline Bhakti matches fast online Bhakti and slow Aarti matches calm Aarti\n- Expands verified Shiv & Himachali Bhakti archive sources with full HTTPS/SHA-256 update security"
+  "versionCode": 39,
+  "versionName": "1.2.25",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.25/app-sideload-release.apk",
+  "sha256": "600123023d59ea65fc55939c9df993418d3b8eaf288674d43bb9d5dc72a6e35d",
+  "releaseNotes": "v1.2.25 Automatic Song Detection & Real-Audio Online Rhythm Matching:\n- Offline & Online: Reads embedded ID3 TCON Genre, COMM Comment, TPE2 Album-Artist, and Devanagari/Gurmukhi scripts automatically (with background in-place library refresh)\n- Automatic Online Discovery: Looks up unknown songs via HTTPS iTunes India & direct artist search without hardcoding song names\n- Real-Audio Online Probing: Samples top online MP3 streams (~256 KB range read) through RhythmAnalyzer for real BPM, bass, and energy matching & automatic queue updates"
 }
