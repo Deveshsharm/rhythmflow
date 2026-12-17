@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "1.2.22",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.22/app-sideload-release.apk",
-  "sha256": "2362456c1c816dbff60af5cb7df507228a53a42e326d3e57b84166778605e3f4",
-  "releaseNotes": "v1.2.22 Security Hardening + Accurate Himachali Song Matching:\n- HTTPS-only updater with SHA-256 checksum verification and APK signing-certificate matching before install\n- Blocks external apps from calling internal PlaybackService crossfade commands, disables ADB backup, and enforces HTTPS traffic\n- Moves sideload keystore credentials out of Gradle source into git-ignored local config\n- Recognizes Himachali/Bharmouri artists & Maayi Bhakti (e.g. Girda Maayi by Ajay Bharmouri) and filters out unrelated tracks like Xotix, Nepali Dohori, or numeric 001/babay archive files"
+  "versionCode": 37,
+  "versionName": "1.2.23",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.23/app-sideload-release.apk",
+  "sha256": "47435559a994da82e114548c0ecf16ed9a010a894c0b5d2132ff39db8a764881",
+  "releaseNotes": "v1.2.23 Online Bhakti Rhythm Matching Fix:\n- Separates online Bhakti tracks into Fast Energetic Bhakti (Damru/Tandav/Bam Lahiri/Bholenath), Mid-Tempo Bhajan/Bhent, and Slow Calm Aarti/Mantra rhythms instead of forcing all Bhakti into one slow/medium tempo\n- Ranks online Bhakti tracks by matching pace + beat rhythm ahead of raw title tags so fast offline Bhakti matches fast online Bhakti and slow Aarti matches calm Aarti\n- Expands verified Shiv & Himachali Bhakti archive sources with full HTTPS/SHA-256 update security"
 }
