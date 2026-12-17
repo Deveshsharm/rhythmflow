@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "1.2.20",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/1.2.20/app-sideload-release.apk",
-  "releaseNotes": "v1.2.20 Smooth Single-Song Flow & Zero Zig-Zag:\n- Prevents slower/medium tracks from breaking fast/high-energy single playback runs due to lyrics/region tag offsets\n- Chains each next full song against both your first seed and the currently playing track to eliminate sudden BPM/energy zig-zags\n- Automatically refreshes the staged next track if background audio scanning completes mid-song, and keeps single-play volume clean after Remix mode"
+  "versionCode": 35,
+  "versionName": "1.2.21",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.21/app-sideload-release.apk",
+  "releaseNotes": "v1.2.21 Online Himachali Bhakti & Naati Precision Matching:\n- Detects Himachali Bhakti (including Onkar Thakur, Hansraj Raghuwanshi, Shiv Kailash, Mata Bhent) and Himachali Naati offline seeds accurately\n- Pulls genuine Himachali Naati & Himachali Shiv/Mata Bhakti MP3s from curated & filtered archives instead of random unrelated tracks\n- Blocks fuzzy Audius/podcast spam (Love Parade, National, Radio Ceylon) and ranks matched online tracks by tight rhythm & tempo\n- Preserves offline rhythm seed seamlessly when playing matched online songs"
 }
