@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "1.2.25",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.25/app-sideload-release.apk",
-  "sha256": "600123023d59ea65fc55939c9df993418d3b8eaf288674d43bb9d5dc72a6e35d",
-  "releaseNotes": "v1.2.25 Automatic Song Detection & Real-Audio Online Rhythm Matching:\n- Offline & Online: Reads embedded ID3 TCON Genre, COMM Comment, TPE2 Album-Artist, and Devanagari/Gurmukhi scripts automatically (with background in-place library refresh)\n- Automatic Online Discovery: Looks up unknown songs via HTTPS iTunes India & direct artist search without hardcoding song names\n- Real-Audio Online Probing: Samples top online MP3 streams (~256 KB range read) through RhythmAnalyzer for real BPM, bass, and energy matching & automatic queue updates"
+  "versionCode": 40,
+  "versionName": "1.2.26",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.26/app-sideload-release.apk",
+  "sha256": "01fc011de12057de41011cd1c0eb80c2c15171b817c8ea872d969903c3d9d77c",
+  "releaseNotes": "v1.2.26 Smooth 60fps UI, Click & Scroll Performance Overhaul:\n- Isolates playback progress bar updates from the song list so Compose no longer recomposes the entire screen every 150-400ms\n- Moves library filtering, Up Next rhythm ranking, and LyricThemeMatcher profile extraction off the main UI thread with caching\n- Adds negative caching, 128px downsampling, and concurrency limits to album artwork thumbnails to prevent MediaMetadataRetriever & GC scroll freezes\n- Runs background audio scans at low background priority with pacing pauses so clicks and scrolling stay instant"
 }
