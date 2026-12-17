@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "1.2.26",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.26/app-sideload-release.apk",
-  "sha256": "01fc011de12057de41011cd1c0eb80c2c15171b817c8ea872d969903c3d9d77c",
-  "releaseNotes": "v1.2.26 Smooth 60fps UI, Click & Scroll Performance Overhaul:\n- Isolates playback progress bar updates from the song list so Compose no longer recomposes the entire screen every 150-400ms\n- Moves library filtering, Up Next rhythm ranking, and LyricThemeMatcher profile extraction off the main UI thread with caching\n- Adds negative caching, 128px downsampling, and concurrency limits to album artwork thumbnails to prevent MediaMetadataRetriever & GC scroll freezes\n- Runs background audio scans at low background priority with pacing pauses so clicks and scrolling stay instant"
+  "versionCode": 42,
+  "versionName": "1.2.28",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.28/app-sideload-release.apk",
+  "sha256": "34844062a90e4aa8c5d8faffb61b090af6c9a1efcbf61389837b5893ae81f99d",
+  "releaseNotes": "v1.2.28 Dynamic Title-vs-Singer Split + Offline-Grade Online Detection:\n- Dynamically separates song topic (before 'By/Feat') from singer personal names and auto-identifies '<Person> Ki Nati' across both offline and online matching — zero static name-trap lists needed\n- Upgrades online streams with offline-identical ID3 TCON/COMM/USLT extraction + 384 KB real-audio RhythmAnalyzer probing persisted to disk cache (top 12 tracks)\n- Keeps v1.2.26 smooth 60fps UI/scroll performance and HTTPS + SHA-256 updater security"
 }
