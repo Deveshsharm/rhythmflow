@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "1.2.19",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.19/app-sideload-release.apk",
-  "releaseNotes": "v1.2.19 Resume Last Played (Offline & Online) + Instant Mood Refresh:\n- Remembers your last played song (offline MP3 or online stream), playback position, and DJ/Shuffle settings even after clearing the app from background/Recents\n- Instant startup mood reclassification fixes Pahadi folk & Shiv Bhakti songs (Bhala Sadhuu Jogia, Bam Lahiri, Dhudua) out of Sad immediately on launch\n- Preserves strict fast/high-bass rhythm feel-lock across Single Smart Shuffle & DJ Remix"
+  "versionCode": 34,
+  "versionName": "1.2.20",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.20/app-sideload-release.apk",
+  "releaseNotes": "v1.2.20 Smooth Single-Song Flow & Zero Zig-Zag:\n- Prevents slower/medium tracks from breaking fast/high-energy single playback runs due to lyrics/region tag offsets\n- Chains each next full song against both your first seed and the currently playing track to eliminate sudden BPM/energy zig-zags\n- Automatically refreshes the staged next track if background audio scanning completes mid-song, and keeps single-play volume clean after Remix mode"
 }
