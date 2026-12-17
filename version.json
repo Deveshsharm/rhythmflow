@@ -1,6 +1,6 @@
 {
   "versionCode": 34,
   "versionName": "1.2.20",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.20/app-sideload-release.apk",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/1.2.20/app-sideload-release.apk",
   "releaseNotes": "v1.2.20 Smooth Single-Song Flow & Zero Zig-Zag:\n- Prevents slower/medium tracks from breaking fast/high-energy single playback runs due to lyrics/region tag offsets\n- Chains each next full song against both your first seed and the currently playing track to eliminate sudden BPM/energy zig-zags\n- Automatically refreshes the staged next track if background audio scanning completes mid-song, and keeps single-play volume clean after Remix mode"
 }
