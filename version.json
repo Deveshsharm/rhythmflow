@@ -1,6 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "1.2.21",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.21/app-sideload-release.apk",
-  "releaseNotes": "v1.2.21 Online Himachali Bhakti & Naati Precision Matching:\n- Detects Himachali Bhakti (including Onkar Thakur, Hansraj Raghuwanshi, Shiv Kailash, Mata Bhent) and Himachali Naati offline seeds accurately\n- Pulls genuine Himachali Naati & Himachali Shiv/Mata Bhakti MP3s from curated & filtered archives instead of random unrelated tracks\n- Blocks fuzzy Audius/podcast spam (Love Parade, National, Radio Ceylon) and ranks matched online tracks by tight rhythm & tempo\n- Preserves offline rhythm seed seamlessly when playing matched online songs"
+  "versionCode": 36,
+  "versionName": "1.2.22",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.22/app-sideload-release.apk",
+  "sha256": "2362456c1c816dbff60af5cb7df507228a53a42e326d3e57b84166778605e3f4",
+  "releaseNotes": "v1.2.22 Security Hardening + Accurate Himachali Song Matching:\n- HTTPS-only updater with SHA-256 checksum verification and APK signing-certificate matching before install\n- Blocks external apps from calling internal PlaybackService crossfade commands, disables ADB backup, and enforces HTTPS traffic\n- Moves sideload keystore credentials out of Gradle source into git-ignored local config\n- Recognizes Himachali/Bharmouri artists & Maayi Bhakti (e.g. Girda Maayi by Ajay Bharmouri) and filters out unrelated tracks like Xotix, Nepali Dohori, or numeric 001/babay archive files"
 }
