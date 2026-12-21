@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "1.2.28",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.28/app-sideload-release.apk",
-  "sha256": "34844062a90e4aa8c5d8faffb61b090af6c9a1efcbf61389837b5893ae81f99d",
-  "releaseNotes": "v1.2.28 Dynamic Title-vs-Singer Split + Offline-Grade Online Detection:\n- Dynamically separates song topic (before 'By/Feat') from singer personal names and auto-identifies '<Person> Ki Nati' across both offline and online matching — zero static name-trap lists needed\n- Upgrades online streams with offline-identical ID3 TCON/COMM/USLT extraction + 384 KB real-audio RhythmAnalyzer probing persisted to disk cache (top 12 tracks)\n- Keeps v1.2.26 smooth 60fps UI/scroll performance and HTTPS + SHA-256 updater security"
+  "versionCode": 44,
+  "versionName": "1.2.30",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.30/app-sideload-release.apk",
+  "sha256": "653afd88013db3b091fbeac4e7425102a4c5d729ba85cc8172f0798181bfba26",
+  "releaseNotes": "v1.2.30 Latest Duplicate Copy Preference + Lyric-Line Search:\n- When duplicate copies of the same song exist on the device, deduplication now always selects the latest downloaded copy (newest dateAddedSec / newer MediaStore ID) instead of keeping older copies\n- Keeps fallback tie-breakers for matching timestamps (analyzed copy, larger file size, non-generic title) while guarding against broken/unreadable downloads\n- Includes v1.2.29 Offline Auto-Lyrics Indexer, Online Lyric-Line Search (LRCLIB + iTunes India), and Hinglish Phonetic Fuzzy Matching"
 }
