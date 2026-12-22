@@ -1,7 +1,7 @@
 {
-  "versionCode": 45,
-  "versionName": "1.2.31",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.31/app-sideload-release.apk",
-  "sha256": "b378a786efc0b0af5b8cbe059deab73f3b69c0e81382cff23833444f27d7ba38",
-  "releaseNotes": "v1.2.31 Pahadi Culture & Bhajan Focus + Live Remote Catalog:\n- Focused Online tabs on Pahadi & Himachali Culture and Bhajans: All Pahadi, Naati & Culture, Pahadi Bhajan, and Latest & Classic (removing generic Western Bass/EDM default noise)\n- Added PahadiCatalogClient supporting GitHub-hosted pahadi_catalog.json (instant updates for Latest + Evergreen Pahadi singer tracks without APK rebuilds)\n- Added latest upload sorting (addeddate desc) alongside classic hits (downloads desc) across major Pahadi singers, districts, and Bhajans, while filtering out non-Himachali false positives"
+  "versionCode": 46,
+  "versionName": "1.2.32",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.32/app-sideload-release.apk",
+  "sha256": "b9d0670f3c8cff446d8bd7eb6e863eff8d90d7ec4be03717a7ff6ca9f22926af",
+  "releaseNotes": "v1.2.32 Akashwani Filter + Same-Singer Latest Match (Ishant Bhardwaj & Pahadi Artists):\n- Blocked Akashwani / All India Radio / Prasar Bharati / IGRMS / 78rpm ethnographic reels from Online Pahadi feeds\n- Added ItunesCatalogClient (official India store 30s previews) + artist metadata discovery so playing tracks like 'Shiv Ji Ra Vasa' prioritizes Ishant Bhardwaj's latest & matching releases (Kelanga Ra Vasa, Nonstop Evergreen Pahadi Naati, Shiva Re Kailasha) right at the top\n- Updated Latest & Classic tab to include 2024-2026 Pahadi singer releases alongside full MP3 tracks from pahadi_catalog.json and Archive.org"
 }
