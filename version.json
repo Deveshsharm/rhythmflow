@@ -1,7 +1,7 @@
 {
-  "versionCode": 46,
-  "versionName": "1.2.32",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.32/app-sideload-release.apk",
-  "sha256": "b9d0670f3c8cff446d8bd7eb6e863eff8d90d7ec4be03717a7ff6ca9f22926af",
-  "releaseNotes": "v1.2.32 Akashwani Filter + Same-Singer Latest Match (Ishant Bhardwaj & Pahadi Artists):\n- Blocked Akashwani / All India Radio / Prasar Bharati / IGRMS / 78rpm ethnographic reels from Online Pahadi feeds\n- Added ItunesCatalogClient (official India store 30s previews) + artist metadata discovery so playing tracks like 'Shiv Ji Ra Vasa' prioritizes Ishant Bhardwaj's latest & matching releases (Kelanga Ra Vasa, Nonstop Evergreen Pahadi Naati, Shiva Re Kailasha) right at the top\n- Updated Latest & Classic tab to include 2024-2026 Pahadi singer releases alongside full MP3 tracks from pahadi_catalog.json and Archive.org"
+  "versionCode": 47,
+  "versionName": "1.2.33",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.33/app-sideload-release.apk",
+  "sha256": "672205e22c2c50e5a1d580b78aa1fd434f5ed4b473c88f6ffc024c0afc961636",
+  "releaseNotes": "v1.2.33 Full-Length Pahadi MP3s Only (No 30s Clips) + Zero Akashwani Filter:\n- Removed 30-second iTunes audio preview clips so Online Pahadi & Bhajan tabs play only full-length MP3 tracks (with offline download + background Remix support)\n- Kept clean Pahadi Culture & Bhajan focus (All Pahadi, Naati & Culture, Pahadi Bhajan, Latest & Classic) via pahadi_catalog.json + Archive.org (latest & classic uploads) + Audius\n- Blocked Akashwani / All India Radio / Prasar Bharati / IGRMS / 78rpm radio reels while prioritizing same-singer full MP3 matches when available"
 }
