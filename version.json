@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "1.2.30",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.30/app-sideload-release.apk",
-  "sha256": "653afd88013db3b091fbeac4e7425102a4c5d729ba85cc8172f0798181bfba26",
-  "releaseNotes": "v1.2.30 Latest Duplicate Copy Preference + Lyric-Line Search:\n- When duplicate copies of the same song exist on the device, deduplication now always selects the latest downloaded copy (newest dateAddedSec / newer MediaStore ID) instead of keeping older copies\n- Keeps fallback tie-breakers for matching timestamps (analyzed copy, larger file size, non-generic title) while guarding against broken/unreadable downloads\n- Includes v1.2.29 Offline Auto-Lyrics Indexer, Online Lyric-Line Search (LRCLIB + iTunes India), and Hinglish Phonetic Fuzzy Matching"
+  "versionCode": 45,
+  "versionName": "1.2.31",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.31/app-sideload-release.apk",
+  "sha256": "b378a786efc0b0af5b8cbe059deab73f3b69c0e81382cff23833444f27d7ba38",
+  "releaseNotes": "v1.2.31 Pahadi Culture & Bhajan Focus + Live Remote Catalog:\n- Focused Online tabs on Pahadi & Himachali Culture and Bhajans: All Pahadi, Naati & Culture, Pahadi Bhajan, and Latest & Classic (removing generic Western Bass/EDM default noise)\n- Added PahadiCatalogClient supporting GitHub-hosted pahadi_catalog.json (instant updates for Latest + Evergreen Pahadi singer tracks without APK rebuilds)\n- Added latest upload sorting (addeddate desc) alongside classic hits (downloads desc) across major Pahadi singers, districts, and Bhajans, while filtering out non-Himachali false positives"
 }
