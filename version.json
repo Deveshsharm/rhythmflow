@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "1.2.33",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.33/app-sideload-release.apk",
-  "sha256": "672205e22c2c50e5a1d580b78aa1fd434f5ed4b473c88f6ffc024c0afc961636",
-  "releaseNotes": "v1.2.33 Full-Length Pahadi MP3s Only (No 30s Clips) + Zero Akashwani Filter:\n- Removed 30-second iTunes audio preview clips so Online Pahadi & Bhajan tabs play only full-length MP3 tracks (with offline download + background Remix support)\n- Kept clean Pahadi Culture & Bhajan focus (All Pahadi, Naati & Culture, Pahadi Bhajan, Latest & Classic) via pahadi_catalog.json + Archive.org (latest & classic uploads) + Audius\n- Blocked Akashwani / All India Radio / Prasar Bharati / IGRMS / 78rpm radio reels while prioritizing same-singer full MP3 matches when available"
+  "versionCode": 48,
+  "versionName": "1.2.34",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.34/app-sideload-release.apk",
+  "sha256": "0e5f561828f7101534d65bf4ab8db739ba6c7a7ffb185aca7ac12e267efcf556",
+  "releaseNotes": "v1.2.34 Offline RhythmFlow Focus + Smoother Transition & Suggestion Chain:\n- Hidden the Online Music tab cleanly so RhythmFlow focuses on fast, distraction-free offline rhythm playback\n- Fixed rhythm-flow breaks in song suggestions & consecutive transitions (tighter BPM/drive continuity across all tempos, 75% current-song + 25% seed weighting to prevent zig-zagging, and stronger separation of clashing themes like Bhakti vs Party/DJ)\n- Chained Up Next suggestions step-by-step via rankSmoothSequence, excluded failed/unreadable tracks when healthy songs exist, and preserved active rhythm flow when jumping directly to a queued track"
 }
