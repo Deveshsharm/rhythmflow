@@ -1,7 +1,7 @@
 {
-  "versionCode": 48,
-  "versionName": "1.2.34",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.34/app-sideload-release.apk",
-  "sha256": "0e5f561828f7101534d65bf4ab8db739ba6c7a7ffb185aca7ac12e267efcf556",
-  "releaseNotes": "v1.2.34 Offline RhythmFlow Focus + Smoother Transition & Suggestion Chain:\n- Hidden the Online Music tab cleanly so RhythmFlow focuses on fast, distraction-free offline rhythm playback\n- Fixed rhythm-flow breaks in song suggestions & consecutive transitions (tighter BPM/drive continuity across all tempos, 75% current-song + 25% seed weighting to prevent zig-zagging, and stronger separation of clashing themes like Bhakti vs Party/DJ)\n- Chained Up Next suggestions step-by-step via rankSmoothSequence, excluded failed/unreadable tracks when healthy songs exist, and preserved active rhythm flow when jumping directly to a queued track"
+  "versionCode": 49,
+  "versionName": "1.2.35",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.35/app-sideload-release.apk",
+  "sha256": "07c48321009c5fa98cf81e0737bbee0cac6f98b733a4252df05c4ecfe1caa446",
+  "releaseNotes": "v1.2.35 Offline RhythmFlow Polish (Theme Protection + Smooth Cycle Bridging):\n- Strengthened theme-clash protection (tierOffset = 48) so Bhakti or Sad/Soulful flows never get interrupted by party/DJ songs even across adjacent tempo/energy bands\n- Added smooth medium-tempo stepping-stone bridging (pickBridgeTrack) and tail-history retention across full-cycle resets so playlists never jump abruptly from slow end-of-cycle tracks back to fast seeds\n- Keeps v1.2.34 hidden Online tab for distraction-free offline RhythmFlow playback"
 }
