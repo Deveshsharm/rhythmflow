@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "1.2.35",
-  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.35/app-sideload-release.apk",
-  "sha256": "07c48321009c5fa98cf81e0737bbee0cac6f98b733a4252df05c4ecfe1caa446",
-  "releaseNotes": "v1.2.35 Offline RhythmFlow Polish (Theme Protection + Smooth Cycle Bridging):\n- Strengthened theme-clash protection (tierOffset = 48) so Bhakti or Sad/Soulful flows never get interrupted by party/DJ songs even across adjacent tempo/energy bands\n- Added smooth medium-tempo stepping-stone bridging (pickBridgeTrack) and tail-history retention across full-cycle resets so playlists never jump abruptly from slow end-of-cycle tracks back to fast seeds\n- Keeps v1.2.34 hidden Online tab for distraction-free offline RhythmFlow playback"
+  "versionCode": 50,
+  "versionName": "1.2.36",
+  "apkUrl": "https://github.com/Deveshsharm/rhythmflow/releases/download/v1.2.36/app-sideload-release.apk",
+  "sha256": "7da493bf0f1e67849cd5a172ecd5af583de2e3f0c866973f2a6d58d88b32e4ce",
+  "releaseNotes": "v1.2.36 Updater Download Fix + Clear Error Reporting:\n- Fixed update APK download failures on Android 9+ devices where getPackageArchiveInfo returns empty signingInfo on uninstalled v2-signed APKs (keeps strict certificate verification when returned and cryptographic SHA-256 check always)\n- Added explicit HTTPS redirect following with User-Agent & uncompressed content-length verification, plus 120s download timeout\n- Update dialog now shows exact failure details (checksum mismatch, HTTP error, incomplete download, certificate mismatch) instead of generic silent failure"
 }
